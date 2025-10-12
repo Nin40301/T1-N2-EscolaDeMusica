@@ -7,7 +7,7 @@ import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;
 /**
  *
- * @author raiane.souza
+ * @author Nin40301
  */
 public class EscolaDeMusica {
 

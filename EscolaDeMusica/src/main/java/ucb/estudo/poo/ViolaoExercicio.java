@@ -6,7 +6,7 @@ package ucb.estudo.poo;
 
 /**
  *
- * @author raiane.souza
+ * @author Nin40301
  */
 public class ViolaoExercicio extends InstrumentosMusicais {
     private int numeroCordas;
